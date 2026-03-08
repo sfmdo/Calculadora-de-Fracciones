@@ -1,0 +1,23 @@
+# --- NetBeans Specific ---
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# --- NetBeans Private (Configuraciones locales de tu PC) ---
+nbproject/private/
+
+# --- Compiled Java Files ---
+*.class
+*.jar
+*.war
+*.ear
+
+# --- Log Files ---
+*.log
+
+# --- OS Specific (Archivos basura de Windows/Mac) ---
+Thumbs.db
+.DS_Store
